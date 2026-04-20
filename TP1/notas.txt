@@ -1,0 +1,29 @@
+Todo el proceso de instalacion
+
+DEBIAN/UBUNTU/MAC--------------------------------------
+
+python3 -m venv entornomostro
+
+source entornomostro/bin/activate
+
+pip install matplotlib
+
+pip install PyQt5
+
+pip install ply
+
+python '.\Entregable #1\main.py'
+
+WINDOWS-------------------------------------(USANDO TERMINAL DE VS CODE)
+
+python -m venv entornomostro
+
+.\entornomostro\Scripts\activate
+
+pip install matplotlib
+
+pip install PyQt5
+
+pip install ply
+
+python '.\Entregable #1\main.py'
